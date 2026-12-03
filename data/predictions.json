@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "status": "Autoupdate Active (Real BME Market Data since 2025)",
   "modelMetrics": {
     "ticker": "TEF.MC (BME)",
@@ -2461,7 +2461,12 @@
     },
     {
       "date": "2026-12-02",
-      "price": 3.448,
+      "price": 3.44,
+      "source": "adjclose"
+    },
+    {
+      "date": "2026-12-03",
+      "price": 3.359,
       "source": "adjclose"
     }
   ]
