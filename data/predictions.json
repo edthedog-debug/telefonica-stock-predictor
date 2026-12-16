@@ -2508,6 +2508,11 @@
       "date": "2026-12-15",
       "price": 3.569,
       "source": "adjclose"
+    },
+    {
+      "date": "2026-12-16",
+      "price": 3.546,
+      "source": "adjclose"
     }
   ]
 }
