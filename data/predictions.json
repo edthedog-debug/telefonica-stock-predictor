@@ -2547,7 +2547,12 @@
     {
       "date": "2026-12-28",
       "price": 3.728,
-      "source": "fallback"
+      "source": "adjclose"
+    },
+    {
+      "date": "2026-12-29",
+      "price": 3.735,
+      "source": "adjclose"
     }
   ]
 }
